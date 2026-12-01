@@ -50,7 +50,7 @@
                 },
                 {
                     "label": "Disease Atlas",
-                    "path": "#"
+                    "path": "/disease-atlas"
                 }
             ]
         },
